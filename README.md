@@ -42,6 +42,10 @@ Technical SEO, local SEO, video SEO (VSEO) and voice search optimisation (VSO), 
 
 Brand architecture, visual identity systems, advertising creative and conversion-focused graphic design.
 
+## Live tool: Ad Profit Calculator
+
+**[Open the calculator](https://sanwarhshuvo.github.io/ad-profit-calculator/)** to see whether advertising makes money after product cost, delivery, payment fees and refunds. It shows the break-even ROAS, the most a store can pay per order and which change adds the most profit. Built in plain JavaScript with tested formulas. [Read the code](https://github.com/sanwarHshuvo/ad-profit-calculator).
+
 ## Frameworks I designed
 
 Three free, open frameworks, each with an Excel workbook, templates and a complete worked example. The worked examples use fictional businesses because client data stays confidential.
