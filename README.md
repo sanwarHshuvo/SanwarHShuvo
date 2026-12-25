@@ -17,6 +17,14 @@ Owner-led businesses, including small and medium-sized companies, eCommerce busi
 - **Supporting expertise:** digital marketing and eCommerce, including paid ads, SEO, tracking, WordPress and Shopify.
 
 I start by understanding the business and its real challenges, then recommend what to do first.
+
+## Selected work
+
+- [**GA4 and GTM Tracking Audit Kit**](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit): check whether your sales and enquiry numbers can be trusted before you change a budget. [See the demo report](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit/blob/main/sample/demo-audit-report.md).
+- [**Local SEO Audit Kit**](https://github.com/sanwarHshuvo/local-seo-audit-kit): find what stops nearby customers from finding and contacting a business. [See the demo report](https://github.com/sanwarHshuvo/local-seo-audit-kit/blob/main/sample/demo-audit-report.md).
+
+Both are my own templates with made-up sample data. They are not client work.
+
 ## Education
 
 B.A. (Honours) in English, Government Titumir College, Dhaka
@@ -24,5 +32,5 @@ B.A. (Honours) in English, Government Titumir College, Dhaka
 ## Contact
 
 Tell me what your business is working toward and where it feels stuck.
-<br>[Contact me through my website](https://www.sanwarhshuvo.com/contact-us/) or [connect on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/).
+<br>[Message me on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/) or [use my website](https://www.sanwarhshuvo.com/contact-us/).
 <br>Based in Dhaka, Bangladesh. Working in English and Bengali.
