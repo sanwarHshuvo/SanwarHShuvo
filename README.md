@@ -3,6 +3,8 @@
 **Business Development, Brand Strategy & Growth Expert**
 <br>Clear Direction. Stronger Brands. Focused Growth.
 
+I help businesses grow and people learn with AI.
+
 I have led **2,000+ digital projects**, delivered with my team across Asia, the Middle East, Europe and North America, from high-velocity landing pages to complex service platforms and enterprise-grade eCommerce infrastructure. I connect business direction, brand, code, paid media and measurement in one growth system, for my own startups and for the owner-led businesses I advise.
 
 **[Start a conversation on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)** or [send a project brief through my website](https://www.sanwarhshuvo.com/contact-us/).
@@ -20,6 +22,7 @@ I have led **2,000+ digital projects**, delivered with my team across Asia, the 
 
 | What you are facing | What happens first | What you receive |
 | --- | --- | --- |
+| **There is an idea, but no name, brand or place to sell** | The customer, the business name and the brand direction are settled | A name, logo and brand guideline, then the website and launch marketing by my team |
 | **Growth has stalled and every idea looks urgent** | The best customer, the market position and the first priorities are settled | A strategy brief with an owner, a date and a measure for each priority |
 | **Ads are spending, but profit is unclear** | Profit per order is worked out and the tracking is tested | A tracking audit report, with the fixes that affect money first |
 | **The website or store does not turn visitors into customers** | The offer, the customer journey and the key pages are reviewed | A prioritised plan, then design and development by my team |
@@ -27,13 +30,17 @@ I have led **2,000+ digital projects**, delivered with my team across Asia, the 
 
 ## Live tool: Ad Profit Calculator
 
-**[Open the calculator](https://sanwarhshuvo.github.io/ad-profit-calculator/)** to see whether advertising makes money after product cost, delivery, payment fees and refunds. It shows the break-even ROAS, the most a store can pay per order and which change adds the most profit. Built in plain JavaScript with tested formulas. [Read the code](https://github.com/sanwarHshuvo/ad-profit-calculator).
+**[Open the calculator](https://sanwarhshuvo.github.io/ad-profit-calculator/)** to see whether advertising makes money after product cost, delivery, payment fees and refunds. It shows the break-even ROAS, the most a store can pay per order and which change adds the most profit. Built in plain JavaScript with Claude as the coding assistant, and tested formulas. [Read the code](https://github.com/sanwarHshuvo/ad-profit-calculator).
 
 ## Expertise
 
 ### Business development and brand strategy
 
 Commercial priorities, market positioning, differentiation, customer value and growth planning. This work decides what gets built, promoted and measured first.
+
+### AI integration and automation
+
+Repeated work mapped step by step, so it is clear what AI does, what stays with a person and who approves. Includes prompt engineering, a shared company knowledge base and AI-assisted development with Claude, Claude Code and ChatGPT.
 
 ### Web development, UI/UX and eCommerce architecture
 
@@ -83,7 +90,7 @@ Three free, open frameworks, each with an Excel workbook, templates and a comple
 ## Questions business owners ask
 
 **What does Sanwar H Shuvo do?**
-<br>Sanwar H Shuvo is a Business Development, Brand Strategy & Growth Expert, consultant and entrepreneur in Dhaka, Bangladesh. The work covers strategy, web development, eCommerce, paid advertising, tracking and SEO for owner-led businesses.
+<br>Sanwar H Shuvo is a Business Development, Brand Strategy & Growth Expert, consultant, trainer and entrepreneur in Dhaka, Bangladesh. Shuvo helps businesses grow and people learn with AI, through one complete service from the business name and brand to the website, marketing and ads, and as a trainer and the founder of eLearn IT Institute.
 
 **Which businesses are the best fit?**
 <br>Owner-led companies, small and medium-sized businesses, eCommerce stores and emerging brands that want business, brand and digital work moving in one direction.
@@ -94,9 +101,12 @@ Three free, open frameworks, each with an Excel workbook, templates and a comple
 **Do you work with international clients?**
 <br>Yes. I work from Dhaka with clients across Asia, the Middle East, Europe and North America, in English and Bengali.
 
+**Do you teach?**
+<br>Yes. I am a trainer, and I founded eLearn IT Institute to teach digital skills to beginners.
+
 ## Education
 
-B.A. (Honours) in English and Master's in English, Government Titumir College, Dhaka
+B.A. (Honours) in English and M.A. in English, Government Titumir College, Dhaka
 
 ## Start here
 
