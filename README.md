@@ -20,10 +20,11 @@ I start by understanding the business and its real challenges, then recommend wh
 
 ## Selected work
 
+- [**Brand and Growth Clarity Kit**](https://github.com/sanwarHshuvo/brand-growth-clarity-kit): decide who the business is for, why customers should choose it and what to do first. [See the demo strategy brief](https://github.com/sanwarHshuvo/brand-growth-clarity-kit/blob/main/sample/demo-strategy-brief.md).
 - [**GA4 and GTM Tracking Audit Kit**](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit): check whether your sales and enquiry numbers can be trusted before you change a budget. [See the demo report](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit/blob/main/sample/demo-audit-report.md).
 - [**Local SEO Audit Kit**](https://github.com/sanwarHshuvo/local-seo-audit-kit): find what stops nearby customers from finding and contacting a business. [See the demo report](https://github.com/sanwarHshuvo/local-seo-audit-kit/blob/main/sample/demo-audit-report.md).
 
-Both are my own templates with made-up sample data. They are not client work.
+All three are my own templates with made-up sample data. They are not client work.
 
 ## Education
 
