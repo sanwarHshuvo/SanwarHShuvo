@@ -45,7 +45,7 @@ Full-funnel campaigns on **Meta Ads, Google Ads and TikTok Ads**, planned around
 
 ### Tracking, analytics and data engineering
 
-**Google Analytics 4 (GA4), Google Tag Manager (GTM), server-side tracking, web analytics and Conversion API (CAPI)**, so budget decisions rest on tested numbers.
+**Google Analytics 4 (GA4), Google Tag Manager (GTM), server-side tracking, web analytics and Conversions API (CAPI)**, so budget decisions rest on tested numbers.
 
 ### Search, AI visibility and conversion
 
@@ -76,7 +76,7 @@ Three free, open frameworks, each with an Excel workbook, templates and a comple
 ## Ventures, mission and vision
 
 - **Founder and CEO, eLearn IT Institute:** digital skills training.
-- **Co-founder and CEO, Netqo Technology.**
+- **Earlier venture: co-founder, Netqo Technology.**
 - **Mission:** give owner-led businesses clear direction, a stronger market position and a practical route to growth.
 - **Vision:** build ventures and long-term partnerships where strategy, brand and technology grow a business together.
 
@@ -96,7 +96,7 @@ Three free, open frameworks, each with an Excel workbook, templates and a comple
 
 ## Education
 
-B.A. (Honours) in English, Government Titumir College, Dhaka
+B.A. (Honours) in English and Master's in English, Government Titumir College, Dhaka
 
 ## Start here
 
