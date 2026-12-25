@@ -3,7 +3,7 @@
 **Business Development, Brand Strategy & Growth Expert**
 <br>Clear Direction. Stronger Brands. Focused Growth.
 
-I have architected and delivered **2,000+ digital projects** across Asia, the Middle East, Europe and North America, from high-velocity landing pages to complex service platforms and enterprise-grade eCommerce infrastructure. I connect business direction, brand, code, paid media and measurement in one growth system, for my own startups and for the owner-led businesses I advise.
+I have led **2,000+ digital projects**, delivered with my team across Asia, the Middle East, Europe and North America, from high-velocity landing pages to complex service platforms and enterprise-grade eCommerce infrastructure. I connect business direction, brand, code, paid media and measurement in one growth system, for my own startups and for the owner-led businesses I advise.
 
 **[Start a conversation on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)** or [send a project brief through my website](https://www.sanwarhshuvo.com/contact-us/).
 
@@ -15,6 +15,19 @@ I have architected and delivered **2,000+ digital projects** across Asia, the Mi
 | **Markets** | Asia, the Middle East, Europe and North America |
 | **Leadership** | A specialised execution team, my own startups and advisory work for owner-led businesses |
 | **Career** | In business since 2015, in digital delivery since 2018, an entrepreneur since 2020 |
+
+## Start with the problem
+
+| What you are facing | What happens first | What you receive |
+| --- | --- | --- |
+| **Growth has stalled and every idea looks urgent** | The best customer, the market position and the first priorities are settled | A strategy brief with an owner, a date and a measure for each priority |
+| **Ads are spending, but profit is unclear** | Profit per order is worked out and the tracking is tested | A tracking audit report, with the fixes that affect money first |
+| **The website or store does not turn visitors into customers** | The offer, the customer journey and the key pages are reviewed | A prioritised plan, then design and development by my team |
+| **Nearby customers cannot find the business** | The business profile, reviews, website and enquiry tracking are checked | A local SEO report with a 30-day plan |
+
+## Live tool: Ad Profit Calculator
+
+**[Open the calculator](https://sanwarhshuvo.github.io/ad-profit-calculator/)** to see whether advertising makes money after product cost, delivery, payment fees and refunds. It shows the break-even ROAS, the most a store can pay per order and which change adds the most profit. Built in plain JavaScript with tested formulas. [Read the code](https://github.com/sanwarHshuvo/ad-profit-calculator).
 
 ## Expertise
 
@@ -41,10 +54,6 @@ Technical SEO, local SEO, video SEO (VSEO) and voice search optimisation (VSO), 
 ### Graphic design and visual identity
 
 Brand architecture, visual identity systems, advertising creative and conversion-focused graphic design.
-
-## Live tool: Ad Profit Calculator
-
-**[Open the calculator](https://sanwarhshuvo.github.io/ad-profit-calculator/)** to see whether advertising makes money after product cost, delivery, payment fees and refunds. It shows the break-even ROAS, the most a store can pay per order and which change adds the most profit. Built in plain JavaScript with tested formulas. [Read the code](https://github.com/sanwarHshuvo/ad-profit-calculator).
 
 ## Frameworks I designed
 
@@ -80,7 +89,7 @@ Three free, open frameworks, each with an Excel workbook, templates and a comple
 <br>Owner-led companies, small and medium-sized businesses, eCommerce stores and emerging brands that want business, brand and digital work moving in one direction.
 
 **Can one engagement cover strategy, website, advertising and tracking?**
-<br>Yes. The work starts with the commercial objective, and each part is then planned to support it.
+<br>Yes. I lead the strategy and stay accountable for the work, and my team delivers it. Every part is planned around one commercial objective.
 
 **Do you work with international clients?**
 <br>Yes. I work from Dhaka with clients across Asia, the Middle East, Europe and North America, in English and Bengali.
@@ -91,5 +100,10 @@ B.A. (Honours) in English, Government Titumir College, Dhaka
 
 ## Start here
 
-Tell me what your business is working toward and what stands in the way.
-<br>**[Message me on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)** or [contact me through sanwarhshuvo.com](https://www.sanwarhshuvo.com/contact-us/).
+Send me three things:
+
+1. The link to your website or store.
+2. What the business should achieve in the next 90 days.
+3. What stands in the way right now.
+
+**[Message me on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)** or [contact me through sanwarhshuvo.com](https://www.sanwarhshuvo.com/contact-us/).
