@@ -30,6 +30,15 @@ One complete service, from the business name to the numbers after launch. Take t
 | **Tracking** | GA4, Google Tag Manager, server-side tracking, Conversions API and profit per order | Ad platforms learn from your conversion data, so the data is cleaned first |
 | **AI and automation** | Repeated work in your business mapped step by step, with clear approval points | AI does the repeated steps. A person approves what matters |
 
+## See the method on one brand
+
+I took one fictional business, On Again, from its name to its ads. It repairs stand mixers by post. Both samples show what AI did and what a person decides.
+
+| [**Brand identity sample**](https://github.com/sanwarHshuvo/brand-identity-sample) | [**AI-driven marketing sample**](https://github.com/sanwarHshuvo/ai-marketing-sample) |
+| --- | --- |
+| <a href="https://github.com/sanwarHshuvo/brand-identity-sample"><img src="images/sample-brand.png" alt="The On Again logo: a switch whose knob is a screw head" width="400"></a> | <a href="https://github.com/sanwarHshuvo/ai-marketing-sample"><img src="images/sample-ads.png" alt="Three finished adverts for On Again" width="400"></a> |
+| A name chosen from six, a logo, a 12-page guideline and a brand knowledge base for AI tools | Real market research, the message, content, three ads and a test budget with stop rules |
+
 ## Try my tools, free
 
 ### Ad Profit Calculator
