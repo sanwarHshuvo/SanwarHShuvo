@@ -13,7 +13,7 @@ More traffic does not fix an unclear offer, a weak market position or sales data
 
 I don't chase trends. I build brands. I don't just complete tasks. I solve business problems.
 
-**[Send me a project brief](https://www.sanwarhshuvo.com/contact-us/)**
+**[Message me on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)** or [see all samples on one page](https://sanwarhshuvo.github.io/)
 
 ## What I do
 
@@ -136,7 +136,7 @@ Send me three things:
 2. What the business should achieve in the next 90 days.
 3. What stands in the way right now.
 
-**[Send a project brief](https://www.sanwarhshuvo.com/contact-us/)** or [message me on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/).
+**[Message me on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)**
 
 Be bold. Take the right step. I am with you at every step.
 
