@@ -28,7 +28,25 @@ One complete service, from the business name to the numbers after launch. Take t
 | **Development** | UI/UX, websites, landing pages and eCommerce stores on WordPress, Shopify, Wix and ShopBase | AI-assisted development with Claude Code, then testing |
 | **Marketing** | Meta Ads, Google Ads, TikTok Ads, content, social media, SEO and local SEO | Research, content drafts and ad variations. A person decides the budget |
 | **Tracking** | GA4, Google Tag Manager, server-side tracking, Conversions API and profit per order | Ad platforms learn from your conversion data, so the data is cleaned first |
-| **AI and automation** | Repeated work in your business mapped step by step, with clear approval points | AI does the repeated steps. A person approves what matters |
+
+### AI services
+
+AI takes the repeated steps. Decisions about money stay with you.
+
+| Service | What I set up | What you decide |
+| --- | --- | --- |
+| **AI automation and AI agents** | Lead follow-up, CRM updates, reports, and support assistants for your website or WhatsApp | The spending limit, and which messages always go to a person |
+| **AI search visibility** | Business data and content that ChatGPT, Gemini and Google AI answers can use. It starts with a report on what AI says about your business now | Which facts are right. Nobody can promise an AI mention |
+| **AI for eCommerce** | Product data for Shopify and WooCommerce, product images, a support assistant and email automation | The price, the claims and what goes live |
+| **AI consulting and team training** | A plan of which work needs AI, which tool and what it costs, then training for your team | Which tools are worth paying for |
+
+## See an AI agent stop and ask
+
+<a href="https://sanwarhshuvo.github.io/ai-agent-sample/"><img src="images/sample-agent.png" alt="Three pages from the AI agent sample: a closed shop, a customer with a broken candle, and the decision waiting for the owner." width="100%"></a>
+
+A candle arrives broken after the shop has closed. The agent checks the order, collects the photo and leaves the owner one choice: send another for $15, or refund $34. It has no refund button of its own.
+
+**[Open the demo](https://sanwarhshuvo.github.io/ai-agent-sample/)** or see [how it was tested, failures included](https://github.com/sanwarHshuvo/ai-agent-sample). Emberlune is a fictional brand. The replies are real AI, recorded and not live.
 
 ## See the method on one brand
 
